@@ -102,7 +102,7 @@ rideshare_dsa/
 Clone the repository and move into the project directory:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/sapkotaavash/Rideshare.git
 cd rideshare_dsa
 ```
 
