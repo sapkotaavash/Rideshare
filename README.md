@@ -1,12 +1,19 @@
-# Ride-Hailing DSA Simulator
+# 🚕 Ride-Hailing DSA Simulator
 
 An interactive ride-hailing simulation that demonstrates how data structures and algorithms can improve nearest-driver matching. The project compares a straightforward linear search with a spatial grid search and presents the work performed by each approach through a Pygame visualization.
 
-## Academic Context
+## 🎓 Academic Information
 
-This project is part of the curriculum project for the **Data Structures and Algorithms (DSA)** subject at **Tribhuvan University, Institute of Engineering, Pulchowk Campus**.
+This project is part of the curriculum project for the **Data Structures and Algorithms** subject at **Tribhuvan University, Institute of Engineering, Pulchowk Campus**.
 
-## Team Members
+| Detail | Information |
+|:--|:--|
+| 📚 Course | Data Structures and Algorithms |
+| 🎓 Semester | Fourth Semester |
+| 🏫 Institution | Pulchowk Campus, IOE, TU |
+| 📅 Academic Year | 2026 |
+
+## 👥 Team Members
 
 - Aavash Sapkota
 - Aayush Dulal
